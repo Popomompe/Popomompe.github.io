@@ -10,6 +10,7 @@
 <script>try{var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
 <link rel="stylesheet" href="styles.css">
 <script src="script.js" defer></script>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header class="nav">
@@ -24,9 +25,10 @@
 
 <main id="top">
 <section class="hero">
-  <div class="grid-bg" aria-hidden="true"></div><div class="glow g1" aria-hidden="true"></div><div class="glow g2" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
-    <p class="eyebrow">Hello, I am</p>
+  <div class="hero-bg" aria-hidden="true"><div class="grid-bg"></div><div class="glow g1"></div><div class="glow g2"></div></div>
+  <div class="wrap hero-inner hero-split">
+    <div class="hero-text">
+<p class="eyebrow">Hello, I am</p>
     <h1>Popo Mompe</h1>
     <p class="role">Junior Software Engineer | Full-Stack &amp; Mobile Developer</p>
     <p class="lead">I build web and cross-platform mobile apps with Flutter, Python, and JavaScript. Based in Roodepoort, Gauteng, South Africa, and open to junior developer roles and internships.</p>
@@ -34,6 +36,18 @@
       <a class="btn primary" href="./Popo_Mompe_CV.pdf" download>Download CV</a>
       <a class="btn ghost" href="#contact">Contact Me</a>
     </div>
+    </div>
+    <aside class="term" aria-label="Developer status card">
+      <div class="term-bar"><i></i><i></i><i></i><span>popo@portfolio: ~/status</span></div>
+<pre class="term-body"><span class="pr">$</span> whoami
+Popo Mompe
+<span class="pr">$</span> status --now
+<span class="k">location</span> Roodepoort, Gauteng, ZA
+<span class="k">status  </span> <span class="ok">&#9679; Open to Junior Roles</span>
+<span class="k">stack   </span> Flutter &middot; Python &middot; JavaScript &middot; SQL
+<span class="pr">$</span> <span class="cur"></span></pre>
+      <div class="stats"><div><b>7</b><span>Projects</span></div><div><b>5</b><span>Live Web Apps</span></div><div><b>2</b><span>Work Placements</span></div></div>
+    </aside>
   </div>
 </section>
 
@@ -45,10 +59,10 @@
 <section id="skills" class="wrap sec">
   <h2>Skills</h2>
   <div class="cards four">
-    <div class="card"><h3>Languages</h3><ul class="tags"><li>Python</li><li>JavaScript</li><li>Dart</li><li>SQL</li><li>HTML5</li><li>CSS3</li></ul></div>
+    <div class="card"><h3>Languages &amp; Databases</h3><ul class="tags"><li>Python</li><li>JavaScript</li><li>Dart</li><li>SQL (SQLite)</li><li>HTML5</li><li>CSS3</li></ul></div>
     <div class="card"><h3>Mobile &amp; Web</h3><ul class="tags"><li>Flutter</li><li>Android Studio</li><li>REST APIs</li><li>Responsive UI</li></ul></div>
     <div class="card"><h3>Cloud &amp; Microsoft</h3><ul class="tags"><li>Azure (Entra ID, VMs, Storage)</li><li>Microsoft 365</li><li>Power Apps</li><li>Power Automate</li></ul></div>
-    <div class="card"><h3>Tools &amp; Practices</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>GitLab</li><li>VS Code</li><li>Excel</li><li>Unit Testing</li><li>MVC</li><li>Agile / Scrum</li><li>SDLC</li></ul></div>
+    <div class="card"><h3>Tools &amp; Practices</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>GitLab</li><li>VS Code</li><li>Excel</li><li>Unit Testing</li><li>IT Support</li><li>MVC</li><li>Agile / Scrum</li><li>SDLC</li></ul></div>
   </div>
 </section>
 
@@ -71,51 +85,11 @@
 <section id="projects" class="wrap sec">
   <h2>Featured projects</h2>
   <div class="filters" role="group" aria-label="Filter projects">
-    <button class="chip active" data-filter="all">All</button>
-    <button class="chip" data-filter="web">Web &amp; Mobile</button>
-    <button class="chip" data-filter="data">Python &amp; Data</button>
+    <button class="chip active" data-filter="all">All (7)</button>
+    <button class="chip" data-filter="live">Live Web &amp; Mobile (5)</button>
+    <button class="chip" data-filter="data">Python, SQL &amp; Data (3)</button>
   </div>
-  <div class="cards projects">
-    <article class="card proj" data-cat="web">
-      <!-- SCREENSHOT: save an image as assets/problem-solver-coach.png, then replace the div below with <img src="assets/problem-solver-coach.png" alt="Problem Solver Coach app"> -->
-      <div class="preview"><span>Problem Solver Coach</span></div>
-      <h3>Problem Solver Coach</h3>
-      <p>Cross-platform Flutter app guiding users through structured problem-solving with a 4-step validated form, solution scoring, progress tracking, local storage, clean architecture (models/services/screens), and unit tests.</p>
-      <ul class="tags"><li>Flutter</li><li>Dart</li></ul>
-      <div class="links">
-        <!-- Remove the Live Demo link below until the Flutter web demo is published -->
-        <a class="btn small primary" href="https://popomompe.github.io/problem-solver-coach/" target="_blank" rel="noopener">Live Demo</a>
-        <a class="btn small ghost" href="https://github.com/Popomompe/problem-solver-coach" target="_blank" rel="noopener">View Code</a>
-      </div>
-    </article>
-    <article class="card proj" data-cat="web">
-      <!-- SCREENSHOT: save an image as assets/househaven.png, then replace the div below with <img src="assets/househaven.png" alt="Popo's HouseHaven website"> -->
-      <div class="preview"><span>HouseHaven</span></div>
-      <h3>Popo's HouseHaven — Real Estate Listings Website</h3>
-      <p>Responsive real estate listings site featuring 27 sample property listings, an interactive bond calculator, and South African province and city filters in plain JavaScript.</p>
-      <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
-      <div class="links">
-        <a class="btn small primary" href="https://popomompe.github.io/Popos-HouseHaven/" target="_blank" rel="noopener">Live Demo</a>
-        <a class="btn small ghost" href="https://github.com/Popomompe/Popos-HouseHaven" target="_blank" rel="noopener">View Code</a>
-      </div>
-    </article>
-    <article class="card proj" data-cat="data">
-      <!-- SCREENSHOT: save an image as assets/data-cleaning-tool.png, then replace the div below with <img src="assets/data-cleaning-tool.png" alt="Data Cleaning Tool output"> -->
-      <div class="preview"><span>Data Cleaning Tool</span></div>
-      <h3>Data Cleaning Tool</h3>
-      <p>Python CLI script that cleans and validates CSV contact records, formats South African (+27) phone numbers, removes duplicates, and logs rejected rows with reasons. Covered by 6 unit tests.</p>
-      <ul class="tags"><li>Python</li><li>Unit Testing</li></ul>
-      <div class="links"><a class="btn small primary" href="https://github.com/Popomompe/data-cleaning-tool" target="_blank" rel="noopener">View Code</a></div>
-    </article>
-    <article class="card proj" data-cat="data">
-      <!-- SCREENSHOT: save an image as assets/inventory-tracking-system.png, then replace the div below with <img src="assets/inventory-tracking-system.png" alt="Inventory Tracking System dashboard"> -->
-      <div class="preview"><span>Inventory Tracker</span></div>
-      <h3>Inventory Tracking System</h3>
-      <p>Microsoft Excel stock management tracker with automated formulas, drop-down data validation, conditional formatting, and a reorder-alert dashboard.</p>
-      <ul class="tags"><li>Excel</li><li>Formulas</li><li>Dashboard</li></ul>
-      <div class="links"><a class="btn small primary" href="https://github.com/Popomompe/inventory-tracking-system" target="_blank" rel="noopener">View Code</a></div>
-    </article>
-  </div>
+  <div class="cards projects" id="plist"></div>
 </section>
 
 <section id="education" class="wrap sec">
@@ -137,13 +111,14 @@
   </div>
   <p id="copied" class="copied" role="status" aria-live="polite"></p>
   <ul class="contact-links">
-    <li><a href="tel:+27681206989">Phone: 068 120 6989</a></li>
+    <li><a href="tel:+27681206989">Call: 068 120 6989</a></li>
     <li><a href="https://wa.me/27681206989" target="_blank" rel="noopener">WhatsApp</a></li>
     <li><a href="https://github.com/Popomompe" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="https://www.linkedin.com/in/popomompe" target="_blank" rel="noopener">LinkedIn</a></li>
   </ul>
 </section>
 </main>
+<button id="totop" class="totop" type="button" aria-label="Back to top">&#8593;</button>
 <footer><p>&copy; <span id="year">2026</span> Popo Mompe. Roodepoort, Gauteng, South Africa.</p></footer>
 </body>
 </html>
